@@ -56,3 +56,5 @@ Disallow: /
 # Los buscadores normales pueden indexar el portafolio
 User-agent: *
 Allow: /
+
+Sitemap: https://gulupailustra.github.io/portafolio/sitemap.xml
